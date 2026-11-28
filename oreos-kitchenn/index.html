@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oreo's Kitchenn — Restaurant in Mississauga</title>
+<style>
+  :root{
+    --ink:#2b2118; --paper:#faf5ec; --accent:#c25e1e; --accent-dark:#8f4211;
+    --muted:#756552; --card:#ffffff; --line:#e9dcc6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--paper); color:var(--ink); line-height:1.55;}
+  .topbar{background:var(--ink); color:#f4ead6; text-align:center; padding:.55rem 1rem; font-size:.95rem; letter-spacing:.02em;}
+  .topbar strong{color:#ffb26b;}
+  header.hero{
+    background:linear-gradient(160deg,#33241a 0%, #6b3a16 55%, #c25e1e 130%);
+    color:#fdf8ef; text-align:center; padding:4.2rem 1.2rem 3.4rem;
+  }
+  header.hero .kicker{font-size:.85rem; letter-spacing:.28em; text-transform:uppercase; color:#ffcb96;}
+  header.hero h1{font-size:2.9rem; margin:.6rem 0 .4rem; font-weight:700;}
+  header.hero p{font-size:1.15rem; color:#f2e4cb; max-width:34rem; margin:0 auto;}
+  .cta-row{margin-top:1.8rem; display:flex; gap:.8rem; justify-content:center; flex-wrap:wrap;}
+  .btn{display:inline-block; padding:.85rem 1.7rem; border-radius:999px; text-decoration:none; font-size:1.05rem; font-family:Arial,Helvetica,sans-serif; font-weight:700;}
+  .btn-call{background:#ffb26b; color:#3d2507;}
+  .btn-ghost{border:2px solid #f2e4cb; color:#fdf8ef;}
+  main{max-width:62rem; margin:0 auto; padding:2.4rem 1.2rem 3rem;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); gap:1.2rem;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.6rem 1.5rem; box-shadow:0 2px 10px rgba(70,45,10,.06);}
+  .card h2{font-size:1.25rem; margin-bottom:.6rem; color:var(--accent-dark);}
+  .card p, .card li{font-family:Arial,Helvetica,sans-serif; font-size:.98rem; color:#40362a;}
+  .card ul{list-style:none;}
+  .card li{display:flex; justify-content:space-between; padding:.28rem 0; border-bottom:1px dashed var(--line);}
+  .card li:last-child{border-bottom:none;}
+  .big-phone{font-size:1.5rem; font-weight:700; color:var(--accent-dark); text-decoration:none; font-family:Arial,Helvetica,sans-serif;}
+  .note{margin-top:2.2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.95rem;}
+  footer{border-top:1px solid var(--line); padding:1.4rem 1rem 2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.85rem;}
+  footer .sample{display:inline-block; margin-bottom:.5rem; background:#f1e6cf; color:#5f4a2b; border-radius:999px; padding:.25rem .9rem; font-size:.8rem; letter-spacing:.03em;}
+</style>
+</head>
+<body>
+
+<div class="topbar">Restaurant · <strong>Rathburn Rd W, Mississauga</strong> · Call to order: 519-281-3349</div>
+
+<header class="hero">
+  <div class="kicker">Restaurant · Mississauga</div>
+  <h1>Oreo's Kitchenn</h1>
+  <p>Good food, made with care in Mississauga. Call ahead and your order will be on its way.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+15192813349">Call to Order: 519-281-3349</a>
+    <a class="btn btn-ghost" href="https://www.instagram.com/oreoskitchenn">See Us on Instagram</a>
+  </div>
+</header>
+
+<main>
+  <div class="cards">
+    <section class="card">
+      <h2>Hours</h2>
+      <ul>
+        <li><span>Monday</span><span>9:00 a.m. – 7:30 p.m.</span></li>
+        <li><span>Tuesday</span><span>8:30 a.m. – 8:00 p.m.</span></li>
+        <li><span>Wednesday</span><span>8:30 a.m. – 8:00 p.m.</span></li>
+        <li><span>Thursday</span><span>8:30 a.m. – 8:00 p.m.</span></li>
+        <li><span>Friday</span><span>8:30 a.m. – 8:00 p.m.</span></li>
+        <li><span>Saturday</span><span>7:30 a.m. – 6:00 p.m.</span></li>
+        <li><span>Sunday</span><span>Call to confirm</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Find Us</h2>
+      <p>Rathburn Rd W<br>Mississauga, ON&nbsp; L5B 3Y1</p>
+      <p style="margin-top:.9rem;">Call ahead for your order:<br>
+      <a class="big-phone" href="tel:+15192813349">519-281-3349</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Fresh From the Kitchen</h2>
+      <p>Follow Oreo's Kitchenn on Instagram to see what's cooking and what's on this week — then call to place your order.</p>
+      <p style="margin-top:.9rem;"><a href="https://www.instagram.com/oreoskitchenn" style="color:var(--accent-dark); font-weight:700;">instagram.com/oreoskitchenn</a></p>
+    </section>
+  </div>
+
+  <p class="note">On the finished site, this page carries the full menu, photos of the food, and one-tap ordering.</p>
+</main>
+
+<footer>
+  <span class="sample">SAMPLE HOMEPAGE — prepared for Oreo's Kitchenn by Get It Right Renovations Inc.</span><br>
+  Oreo's Kitchenn · Rathburn Rd W, Mississauga, ON L5B 3Y1 · 519-281-3349
+</footer>
+
+</body>
+</html>
