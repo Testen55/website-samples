@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Estimate — Get It Right Renovations Inc.</title>
+<style>
+  :root{
+    --ink:#22262b; --paper:#f4f4f2; --accent:#c75b12; --accent-dark:#9a460c;
+    --amber:#f2a93b; --muted:#666d75; --card:#ffffff; --line:#ddd9d2;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--paper); color:var(--ink); line-height:1.55;}
+  .topbar{background:var(--ink); color:#eceff2; text-align:center; padding:.55rem 1rem; font-size:.95rem; letter-spacing:.02em; font-family:Arial,Helvetica,sans-serif;}
+  .topbar strong{color:var(--amber);}
+  .topbar a{color:#eceff2; text-decoration:none; font-weight:700;}
+  nav.mainnav{background:#2c3138; text-align:center; padding:.6rem 1rem; font-family:Arial,Helvetica,sans-serif;}
+  nav.mainnav a{color:#d7dce1; text-decoration:none; margin:0 .9rem; font-size:.95rem;}
+  nav.mainnav a:hover{text-decoration:underline;}
+  nav.mainnav a.current{color:var(--amber); font-weight:700;}
+  header.hero{
+    background:linear-gradient(160deg,#171a1e 0%, #33383f 55%, #c75b12 135%);
+    color:#f7f8f9; text-align:center; padding:3.8rem 1.2rem 3rem;
+  }
+  header.hero .kicker{font-size:.85rem; letter-spacing:.28em; text-transform:uppercase; color:#ffc890; font-family:Arial,Helvetica,sans-serif;}
+  header.hero h1{font-size:2.6rem; margin:.6rem 0 .4rem; font-weight:700;}
+  header.hero p{font-size:1.12rem; color:#e8e3da; max-width:36rem; margin:0 auto;}
+  .cta-row{margin-top:1.7rem; display:flex; gap:.8rem; justify-content:center; flex-wrap:wrap;}
+  .btn{display:inline-block; padding:.85rem 1.7rem; border-radius:999px; text-decoration:none; font-size:1.05rem; font-family:Arial,Helvetica,sans-serif; font-weight:700; border:none; cursor:pointer;}
+  .btn-call{background:var(--amber); color:#33270a;}
+  .btn-ghost{border:2px solid #e8e3da; color:#f7f8f9; background:transparent;}
+  main{max-width:62rem; margin:0 auto; padding:2.4rem 1.2rem 3rem;}
+  h2.section-title{font-size:1.55rem; margin-bottom:.5rem; color:var(--ink);}
+  p.lede{font-family:Arial,Helvetica,sans-serif; color:#3c4148; max-width:44rem; margin-bottom:1.6rem;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.2rem; margin-bottom:2.4rem;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.5rem 1.4rem; box-shadow:0 2px 10px rgba(20,25,35,.06);}
+  .card .step-num{display:inline-block; background:var(--accent); color:#fff; font-family:Arial,Helvetica,sans-serif; font-weight:700; border-radius:999px; width:2rem; height:2rem; line-height:2rem; text-align:center; margin-bottom:.6rem;}
+  .card h3{font-size:1.15rem; margin-bottom:.45rem; color:var(--accent-dark);}
+  .card p{font-family:Arial,Helvetica,sans-serif; font-size:.97rem; color:#3c4148;}
+  .form-card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.8rem 1.6rem; box-shadow:0 2px 10px rgba(20,25,35,.06);}
+  .form-card h2{font-size:1.4rem; margin-bottom:.4rem;}
+  .form-card .form-lede{font-family:Arial,Helvetica,sans-serif; color:#3c4148; font-size:.97rem; margin-bottom:1.4rem;}
+  form .grid2{display:grid; grid-template-columns:1fr 1fr; gap:1rem;}
+  @media (max-width:640px){ form .grid2{grid-template-columns:1fr;} }
+  .field{margin-bottom:1rem;}
+  label{display:block; font-family:Arial,Helvetica,sans-serif; font-weight:700; font-size:.9rem; margin-bottom:.35rem;}
+  input[type="text"], input[type="tel"], input[type="email"], select, textarea{
+    width:100%; padding:.7rem .8rem; border:1px solid var(--line); border-radius:10px;
+    font-family:Arial,Helvetica,sans-serif; font-size:1rem; background:#fff; color:var(--ink);
+  }
+  input:focus, select:focus, textarea:focus{outline:2px solid var(--amber); outline-offset:1px;}
+  textarea{min-height:7rem; resize:vertical;}
+  .radio-row{display:flex; gap:1.4rem; flex-wrap:wrap; font-family:Arial,Helvetica,sans-serif; font-size:.97rem;}
+  .radio-row label{display:inline-flex; align-items:center; gap:.45rem; font-weight:400; margin-bottom:0;}
+  .consent{display:flex; gap:.7rem; align-items:flex-start; background:#faf6ee; border:1px solid var(--line); border-radius:10px; padding:.9rem 1rem; margin:1.2rem 0 1.4rem;}
+  .consent input[type="checkbox"]{width:1.2rem; height:1.2rem; margin-top:.15rem; flex:none;}
+  .consent label{font-weight:400; font-size:.9rem; margin-bottom:0; line-height:1.45;}
+  .submit-row{text-align:center;}
+  .submit-btn{background:var(--amber); color:#33270a; font-size:1.1rem; padding:.95rem 2.4rem;}
+  .or-call{text-align:center; margin-top:1.6rem; font-family:Arial,Helvetica,sans-serif; color:#3c4148;}
+  .big-phone{font-size:1.4rem; font-weight:700; color:var(--accent-dark); text-decoration:none; font-family:Arial,Helvetica,sans-serif;}
+  footer{border-top:1px solid var(--line); padding:1.4rem 1rem 2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.85rem; line-height:1.6;}
+  footer .saying{font-family:Georgia,'Times New Roman',serif; font-size:1rem; color:var(--accent-dark); display:block; margin-bottom:.4rem;}
+</style>
+</head>
+<body>
+
+<div class="topbar">Get It Right Renovations Inc. · Local 27 Signatory · Toll-free <a href="tel:+18667973667">1-866-797-3667</a></div>
+
+<nav class="mainnav">
+  <a href="index.html" class="current">Free Estimate</a>
+  <a href="about.html">About Us</a>
+  <a href="book.html">Book a Consultation</a>
+</nav>
+
+<header class="hero">
+  <div class="kicker">Renovation Contractor · Local 27 Signatory</div>
+  <h1>You dream it, we build it.</h1>
+  <p>Tell us about your project and start with a free estimate. You answer a few questions, we review your project by hand, and we call you to talk it through.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="#estimate-form">Start Your Free Estimate</a>
+    <a class="btn btn-ghost" href="tel:+18667973667">Call 1-866-797-3667</a>
+  </div>
+</header>
+
+<main>
+  <h2 class="section-title">How it works</h2>
+  <p class="lede">Three steps, in plain order. No pressure at any of them — you decide how far you take it.</p>
+
+  <div class="cards">
+    <section class="card">
+      <span class="step-num">1</span>
+      <h3>Tell us about your project</h3>
+      <p>Fill in the form below — where the project is, what kind of work you have in mind, your budget range, and your timeline. It takes a couple of minutes.</p>
+    </section>
+    <section class="card">
+      <span class="step-num">2</span>
+      <h3>We review it and call you</h3>
+      <p>We read every request ourselves and call you from our toll-free line to talk through your project and your free estimate.</p>
+    </section>
+    <section class="card">
+      <span class="step-num">3</span>
+      <h3>Book a consultation</h3>
+      <p>If your project is a fit, you can book a paid consultation for a detailed look and a written quote. Your consultation fee is credited in full toward your job when you sign with us.</p>
+    </section>
+  </div>
+
+  <section class="form-card" id="estimate-form">
+    <h2>Start with your free estimate</h2>
+    <p class="form-lede">Answer what you can. The more you tell us, the more useful your estimate will be.</p>
+
+    <form action="https://docs.google.com/forms/d/e/1FAIpQLSctW9BxkTAfc4iD4M2ue9YPku8SxSEglHlQMRwNfsLPshux0Q/formResponse" method="post" target="gf-frame" onsubmit="gfSubmitted=true;">
+      <div class="grid2">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="entry.1929112559" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="entry.1419261272" autocomplete="tel" required>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="entry.1164263724" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="location">Project location (city and neighbourhood or street)</label>
+          <input type="text" id="location" name="entry.595710458" required>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label for="service">Type of project</label>
+          <select id="service" name="entry.1676928969" required>
+            <option value="">Choose one…</option>
+            <option>Kitchen renovation</option>
+            <option>Bathroom renovation</option>
+            <option>Basement finishing</option>
+            <option>Deck or fence</option>
+            <option>Flooring</option>
+            <option>Painting</option>
+            <option>Home addition</option>
+            <option>General renovation</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="budget">Budget range</label>
+          <select id="budget" name="entry.1054747445" required>
+            <option value="">Choose one…</option>
+            <option>Under $5,000</option>
+            <option>$5,000 – $15,000</option>
+            <option>$15,000 – $30,000</option>
+            <option>$30,000 – $60,000</option>
+            <option>$60,000 – $100,000</option>
+            <option>Over $100,000</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label for="timeline">When would you like the work done?</label>
+          <select id="timeline" name="entry.1932390237" required>
+            <option value="">Choose one…</option>
+            <option>As soon as possible</option>
+            <option>Within 1 to 3 months</option>
+            <option>Within 3 to 6 months</option>
+            <option>More than 6 months from now</option>
+            <option>Just planning for now</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Do you own or rent the property?</label>
+          <div class="radio-row">
+            <label><input type="radio" name="entry.1905477922" value="I own it"> I own it</label>
+            <label><input type="radio" name="entry.1905477922" value="I rent it"> I rent it</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="description">Tell us about your project</label>
+        <textarea id="description" name="entry.471943151" placeholder="What are you hoping to have done? Room sizes, finishes you like, anything you already know — whatever you have."></textarea>
+      </div>
+
+      <div class="consent">
+        <input type="checkbox" id="consent" name="entry.1076015793" value="Yes">
+        <label for="consent">Yes — I agree that Get It Right Renovations Inc. may email me about my project and its renovation services. I understand I can unsubscribe at any time. (Optional: your estimate request goes ahead either way.)</label>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="btn submit-btn">Send My Free Estimate Request</button>
+      </div>
+    </form>
+    <script>var gfSubmitted=false;</script>
+    <iframe name="gf-frame" title="Form submission" style="display:none" onload="if(window.gfSubmitted){window.location.href='thanks.html';}"></iframe>
+
+    <p class="or-call">Prefer to talk it over first? Call us toll-free:<br>
+    <a class="big-phone" href="tel:+18667973667">1-866-797-3667</a></p>
+  </section>
+</main>
+
+<footer>
+  <span class="saying">You dream it, we build it.</span>
+  Get It Right Renovations Inc. · Ontario Corporation Number 002542194<br>
+  Mailing address: 45 Bramalea Rd, Suite 208-598, Brampton · 1-866-797-3667 · getitrightrenos.ca
+</footer>
+
+</body>
+</html>
