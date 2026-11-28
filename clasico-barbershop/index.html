@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clasico Barbershop — Barbershop in Mississauga</title>
+<style>
+  :root{
+    --ink:#201c15; --paper:#f8f5ef; --accent:#8c6a1d; --accent-dark:#5f470f;
+    --muted:#6e6455; --card:#ffffff; --line:#e4dcc8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--paper); color:var(--ink); line-height:1.55;}
+  .topbar{background:var(--ink); color:#f0e8d5; text-align:center; padding:.55rem 1rem; font-size:.95rem; letter-spacing:.02em;}
+  .topbar strong{color:#e9cd85;}
+  header.hero{
+    background:linear-gradient(160deg,#14110b 0%, #3a2f14 55%, #8c6a1d 130%);
+    color:#fdf8f0; text-align:center; padding:4.2rem 1.2rem 3.4rem;
+  }
+  header.hero .kicker{font-size:.85rem; letter-spacing:.28em; text-transform:uppercase; color:#ecd28e;}
+  header.hero h1{font-size:2.9rem; margin:.6rem 0 .4rem; font-weight:700;}
+  header.hero p{font-size:1.15rem; color:#eee3c8; max-width:34rem; margin:0 auto;}
+  .cta-row{margin-top:1.8rem; display:flex; gap:.8rem; justify-content:center; flex-wrap:wrap;}
+  .btn{display:inline-block; padding:.85rem 1.7rem; border-radius:999px; text-decoration:none; font-size:1.05rem; font-family:Arial,Helvetica,sans-serif; font-weight:700;}
+  .btn-call{background:#e9cd85; color:#33270a;}
+  .btn-ghost{border:2px solid #eee3c8; color:#fdf8f0;}
+  main{max-width:62rem; margin:0 auto; padding:2.4rem 1.2rem 3rem;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); gap:1.2rem;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.6rem 1.5rem; box-shadow:0 2px 10px rgba(60,40,10,.06);}
+  .card h2{font-size:1.25rem; margin-bottom:.6rem; color:var(--accent-dark);}
+  .card p, .card li{font-family:Arial,Helvetica,sans-serif; font-size:.98rem; color:#3c362d;}
+  .card ul{list-style:none;}
+  .card li{padding:.28rem 0; border-bottom:1px dashed var(--line);}
+  .card li:last-child{border-bottom:none;}
+  .card ul.hours li{display:flex; justify-content:space-between;}
+  .big-phone{font-size:1.5rem; font-weight:700; color:var(--accent-dark); text-decoration:none; font-family:Arial,Helvetica,sans-serif;}
+  .note{margin-top:2.2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.95rem;}
+  footer{border-top:1px solid var(--line); padding:1.4rem 1rem 2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.85rem;}
+  footer .sample{display:inline-block; margin-bottom:.5rem; background:#eee7d2; color:#5c4f2e; border-radius:999px; padding:.25rem .9rem; font-size:.8rem; letter-spacing:.03em;}
+</style>
+</head>
+<body>
+
+<div class="topbar">Open every day · <strong>10:00 a.m. – 8:00 p.m.</strong> · 5105 Hurontario St, Mississauga</div>
+
+<header class="hero">
+  <div class="kicker">Barbershop · Mississauga</div>
+  <h1>Clasico Barbershop</h1>
+  <p>Barbering on Hurontario Street in Mississauga — haircuts, hot towel shaves and beard work, seven days a week.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+19059979509">Call the Shop: 905-997-9509</a>
+    <a class="btn btn-ghost" href="https://www.fresha.com/book-now/clasico-barbershop-hpu744qa/services?lid=2912860&share=true&pId=2816245">Book on Fresha</a>
+  </div>
+</header>
+
+<main>
+  <div class="cards">
+    <section class="card">
+      <h2>Hours</h2>
+      <ul class="hours">
+        <li><span>Monday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Tuesday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Wednesday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Thursday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Friday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Saturday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Sunday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Find Us</h2>
+      <p>5105 Hurontario St, Suite 104<br>Mississauga, ON&nbsp; L4Z 0C9</p>
+      <p style="margin-top:.9rem;">Call the shop:<br>
+      <a class="big-phone" href="tel:+19059979509">905-997-9509</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Services</h2>
+      <ul>
+        <li>Haircut</li>
+        <li>Beard hot towel shave</li>
+        <li>Beard trim</li>
+        <li>Beard trim line-up</li>
+        <li>Line-up</li>
+        <li>Cheeks wax or threading</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="note">On the finished site, this page sits in front of the Fresha booking — a real homepage, a gallery, and one tap to book.</p>
+</main>
+
+<footer>
+  <span class="sample">SAMPLE HOMEPAGE — prepared for Clasico Barbershop <br>Sample built by Trust Digital — backed by Get It Right Renovations Inc.</span><br><span class="tagline">We don’t just renovate your home and business. We also renovate your website, too.</span><br>
+  Clasico Barbershop · 5105 Hurontario St, Suite 104, Mississauga, ON L4Z 0C9 · 905-997-9509
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Barber Station — Barbershop in Burlington</title>
+<style>
+  :root{
+    --ink:#1d232e; --paper:#f2f3f6; --accent:#b0703c; --accent-dark:#7d4e27;
+    --muted:#626a78; --card:#ffffff; --line:#dde0e6;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--paper); color:var(--ink); line-height:1.55;}
+  .topbar{background:var(--ink); color:#e8eaf0; text-align:center; padding:.55rem 1rem; font-size:.95rem; letter-spacing:.02em;}
+  .topbar strong{color:#e0aa72;}
+  header.hero{
+    background:linear-gradient(160deg,#12151d 0%, #2c3648 55%, #b0703c 130%);
+    color:#fdf8f0; text-align:center; padding:4.2rem 1.2rem 3.4rem;
+  }
+  header.hero .kicker{font-size:.85rem; letter-spacing:.28em; text-transform:uppercase; color:#d9b98c;}
+  header.hero h1{font-size:2.9rem; margin:.6rem 0 .4rem; font-weight:700;}
+  header.hero p{font-size:1.15rem; color:#dde2ea; max-width:34rem; margin:0 auto;}
+  .cta-row{margin-top:1.8rem; display:flex; gap:.8rem; justify-content:center; flex-wrap:wrap;}
+  .btn{display:inline-block; padding:.85rem 1.7rem; border-radius:999px; text-decoration:none; font-size:1.05rem; font-family:Arial,Helvetica,sans-serif; font-weight:700;}
+  .btn-call{background:#e0aa72; color:#2e1f0c;}
+  .btn-ghost{border:2px solid #dde2ea; color:#fdf8f0;}
+  main{max-width:62rem; margin:0 auto; padding:2.4rem 1.2rem 3rem;}
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); gap:1.2rem;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.6rem 1.5rem; box-shadow:0 2px 10px rgba(60,40,10,.06);}
+  .card h2{font-size:1.25rem; margin-bottom:.6rem; color:var(--accent-dark);}
+  .card p, .card li{font-family:Arial,Helvetica,sans-serif; font-size:.98rem; color:#3c362d;}
+  .card ul{list-style:none;}
+  .card li{padding:.28rem 0; border-bottom:1px dashed var(--line);}
+  .card li:last-child{border-bottom:none;}
+  .card ul.hours li{display:flex; justify-content:space-between;}
+  .big-phone{font-size:1.5rem; font-weight:700; color:var(--accent-dark); text-decoration:none; font-family:Arial,Helvetica,sans-serif;}
+  .note{margin-top:2.2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.95rem;}
+  footer{border-top:1px solid var(--line); padding:1.4rem 1rem 2rem; text-align:center; color:var(--muted); font-family:Arial,Helvetica,sans-serif; font-size:.85rem;}
+  footer .sample{display:inline-block; margin-bottom:.5rem; background:#e6e8ee; color:#49505e; border-radius:999px; padding:.25rem .9rem; font-size:.8rem; letter-spacing:.03em;}
+</style>
+</head>
+<body>
+
+<div class="topbar">Barbershop · <strong>Open Tuesday–Sunday</strong> · 2011 Lakeshore Rd, Burlington</div>
+
+<header class="hero">
+  <div class="kicker">Barbershop · Burlington Lakeshore</div>
+  <h1>The Barber Station</h1>
+  <p>Haircuts, styles and razor shaves on Lakeshore Road in Burlington — with over 20 years of experience behind the chair.</p>
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+19056322363">Call to Book: 905-632-2363</a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=The+Barber+Station+2011+Lakeshore+Rd+Burlington+ON">Get Directions</a>
+  </div>
+</header>
+
+<main>
+  <div class="cards">
+    <section class="card">
+      <h2>Hours</h2>
+      <ul class="hours">
+        <li><span>Tuesday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Wednesday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Thursday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Friday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Saturday</span><span>10:00 a.m. – 8:00 p.m.</span></li>
+        <li><span>Sunday</span><span>11:00 a.m. – 5:00 p.m.</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Find Us</h2>
+      <p>2011 Lakeshore Rd<br>Burlington, ON</p>
+      <p style="margin-top:.9rem;">Call to book:<br>
+      <a class="big-phone" href="tel:+19056322363">905-632-2363</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Services</h2>
+      <ul>
+        <li>Haircuts</li>
+        <li>Styles</li>
+        <li>Razor shave</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="note">On the finished site, this page becomes a full homepage — barber profiles, the full service menu, and one-tap booking.</p>
+</main>
+
+<footer>
+  <span class="sample">SAMPLE HOMEPAGE — prepared for The Barber Station <br>Sample built by Trust Digital — backed by Get It Right Renovations Inc.</span><br><span class="tagline">We don’t just renovate your home and business. We also renovate your website, too.</span><br>
+  The Barber Station · 2011 Lakeshore Rd, Burlington, ON · 905-632-2363
+</footer>
+
+</body>
+</html>
